@@ -1,0 +1,123 @@
+<!--index.wxml-->
+<view class="container">
+  <!-- 标题区 -->
+  <view class="header">
+    <view class="logo">
+      <view class="logo-icon">▶</view>
+      <text class="logo-text">看了么</text>
+    </view>
+    <view class="subtitle">发现全球流媒体好片</view>
+  </view>
+  <scroll-view class="platform-scroll" scroll-x="true">
+    <view class="platform-list">
+      <view 
+        class="platform-tag {{currentPlatform === 'all' ? 'active' : ''}}" 
+        bindtap="switchPlatform" 
+        data-platform="all">
+        全部
+      </view>
+      <view 
+        class="platform-tag platform-netflix {{currentPlatform === 'netflix' ? 'active' : ''}}" 
+        bindtap="switchPlatform" 
+        data-platform="netflix">
+        Netflix
+      </view>
+      <view 
+        class="platform-tag platform-disney {{currentPlatform === 'disney' ? 'active' : ''}}" 
+        bindtap="switchPlatform" 
+        data-platform="disney">
+        Disney+
+      </view>
+      <view 
+        class="platform-tag platform-hbo {{currentPlatform === 'hbo' ? 'active' : ''}}" 
+        bindtap="switchPlatform" 
+        data-platform="hbo">
+        HBO Max
+      </view>
+      <view 
+        class="platform-tag platform-apple {{currentPlatform === 'apple' ? 'active' : ''}}" 
+        bindtap="switchPlatform" 
+        data-platform="apple">
+        Apple TV+
+      </view>
+      <view 
+        class="platform-tag platform-amazon {{currentPlatform === 'amazon' ? 'active' : ''}}" 
+        bindtap="switchPlatform" 
+        data-platform="amazon">
+        Prime Video
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 分类 -->
+  <scroll-view class="category-scroll" scroll-x="true">
+    <view class="category-list">
+      <view 
+        class="category-item {{currentCategory === 'popular' ? 'active' : ''}}" 
+        bindtap="switchCategory" 
+        data-category="popular">
+        🔥 热门推荐
+      </view>
+      <view 
+        class="category-item {{currentCategory === 'new' ? 'active' : ''}}" 
+        bindtap="switchCategory" 
+        data-category="new">
+        ⬆️ 新增
+      </view>
+      <view 
+        class="category-item {{currentCategory === 'toprated' ? 'active' : ''}}" 
+        bindtap="switchCategory" 
+        data-category="toprated">
+        ⭐ 高分神作
+      </view>
+      <view 
+        class="category-item {{currentCategory === 'movie' ? 'active' : ''}}" 
+        bindtap="switchCategory" 
+        data-category="movie">
+        🎬 电影
+      </view>
+      <view 
+        class="category-item {{currentCategory === 'tv' ? 'active' : ''}}" 
+        bindtap="switchCategory" 
+        data-category="tv">
+        📺 剧集
+      </view>
+      <view 
+        class="category-item {{currentCategory === 'upcoming' ? 'active' : ''}}" 
+        bindtap="switchCategory" 
+        data-category="upcoming">
+        🕐 即将上线
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 海报墙 -->
+  <view class="poster-wall">
+    <view class="poster-grid">
+      <view 
+        class="poster-card" 
+        wx:for="{{posterList}}" 
+        wx:key="id" 
+        bindtap="goToDetail" 
+        data-id="{{item.id}}"
+        data-type="{{item.media_type}}">
+        <image class="poster-img" src="{{item.poster_path}}" mode="aspectFill"></image>
+        <view class="poster-info">
+          <view class="poster-title">{{item.title}}</view>
+          <view class="poster-meta">
+            <text class="platform-badge platform-{{item.platform}}">{{item.platformText}}</text>
+            <text class="rating">★ {{item.vote_average}}</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 加载更多 -->
+  <view class="load-more" wx:if="{{hasMore}}">
+    <text>加载中...</text>
+  </view>
+  <view class="load-more" wx:else>
+    <text>没有更多了</text>
+  </view>
+</view>

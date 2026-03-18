@@ -1,0 +1,40 @@
+<!--platform.wxml-->
+<view class="container">
+  <view class="platform-list">
+    <view class="platform-card" bindtap="goToPlatform" data-platform="netflix">
+      <view class="platform-bg netflix"></view>
+      <view class="platform-info">
+        <text class="platform-name">Netflix</text>
+        <text class="platform-desc">奈飞 · 全球最大流媒体</text>
+      </view>
+    </view>
+    <view class="platform-card" bindtap="goToPlatform" data-platform="disney">
+      <view class="platform-bg disney"></view>
+      <view class="platform-info">
+        <text class="platform-name">Disney+</text>
+        <text class="platform-desc">迪士尼 · 漫威 · 星球大战</text>
+      </view>
+    </view>
+    <view class="platform-card" bindtap="goToPlatform" data-platform="hbo">
+      <view class="platform-bg hbo"></view>
+      <view class="platform-info">
+        <text class="platform-name">HBO Max</text>
+        <text class="platform-desc">HBO · 高分剧集代名词</text>
+      </view>
+    </view>
+    <view class="platform-card" bindtap="goToPlatform" data-platform="apple">
+      <view class="platform-bg apple"></view>
+      <view class="platform-info">
+        <text class="platform-name">Apple TV+</text>
+        <text class="platform-desc">苹果 · 高品质自制剧</text>
+      </view>
+    </view>
+    <view class="platform-card" bindtap="goToPlatform" data-platform="amazon">
+      <view class="platform-bg amazon"></view>
+      <view class="platform-info">
+        <text class="platform-name">Prime Video</text>
+        <text class="platform-desc">亚马逊 · 会员免费看</text>
+      </view>
+    </view>
+  </view>
+</view>

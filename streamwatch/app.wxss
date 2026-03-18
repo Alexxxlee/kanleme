@@ -1,0 +1,27 @@
+/* app.wxss */
+page {
+  background-color: #0d0d0d;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.container {
+  padding: 0 20rpx;
+}
+
+/* 平台标签颜色 */
+.platform-netflix { background-color: #E50914; }
+.platform-disney { background-color: #113CCF; }
+.platform-hbo { background-color: #5822B4; }
+.platform-apple { background-color: #555555; }
+.platform-amazon { background-color: #00A8E1; }
+
+/* 通用按钮 */
+.btn-primary {
+  background: linear-gradient(135deg, #E50914, #B20710);
+  color: white;
+  padding: 20rpx 40rpx;
+  border-radius: 12rpx;
+  font-size: 28rpx;
+  text-align: center;
+}

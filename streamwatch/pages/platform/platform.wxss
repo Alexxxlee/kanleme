@@ -1,0 +1,57 @@
+/* platform.wxss */
+.container {
+  padding: 30rpx;
+  padding-bottom: calc(30rpx + env(safe-area-inset-bottom));
+  background-color: #0d0d0d;
+  min-height: 100vh;
+}
+
+.platform-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.platform-card {
+  position: relative;
+  height: 160rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+}
+
+.platform-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.85;
+}
+
+.platform-bg.netflix { background: linear-gradient(135deg, #E50914, #B20710); }
+.platform-bg.disney { background: linear-gradient(135deg, #113CCF, #0a2885); }
+.platform-bg.hbo { background: linear-gradient(135deg, #5822B4, #3d1575); }
+.platform-bg.apple { background: linear-gradient(135deg, #666, #444); }
+.platform-bg.amazon { background: linear-gradient(135deg, #00A8E1, #0088cc); }
+
+.platform-info {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  padding: 0 36rpx;
+}
+
+.platform-name {
+  font-size: 38rpx;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 8rpx;
+}
+
+.platform-desc {
+  font-size: 22rpx;
+  color: rgba(255,255,255,0.75);
+}

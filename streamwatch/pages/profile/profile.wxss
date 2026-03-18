@@ -1,0 +1,118 @@
+/* profile.wxss */
+.container {
+  padding: 30rpx;
+  padding-bottom: calc(30rpx + env(safe-area-inset-bottom));
+  background-color: #0d0d0d;
+  min-height: 100vh;
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx 0;
+}
+
+.avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 60rpx;
+  background: linear-gradient(135deg, #E50914, #B20710);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50rpx;
+  margin-bottom: 20rpx;
+}
+
+.username {
+  font-size: 36rpx;
+  font-weight: 700;
+  margin-bottom: 8rpx;
+  color: #FFE4B5;
+}
+
+.desc {
+  font-size: 24rpx;
+  color: #666;
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  margin: 30rpx 0 20rpx;
+  color: #fff;
+  padding-left: 10rpx;
+}
+
+.watch-list {
+  display: flex;
+  gap: 16rpx;
+}
+
+.watch-item {
+  flex: 1;
+  background-color: #1a1a1a;
+  border-radius: 16rpx;
+  padding: 24rpx 16rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.watch-icon {
+  font-size: 36rpx;
+}
+
+.watch-label {
+  font-size: 22rpx;
+  color: #888;
+}
+
+.watch-count {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #FFE4B5;
+}
+
+.menu-list {
+  background-color: #1a1a1a;
+  border-radius: 16rpx;
+  overflow: hidden;
+  margin-top: 10rpx;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 28rpx 24rpx;
+  border-bottom: 1rpx solid #2a2a2a;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.icon {
+  font-size: 34rpx;
+  margin-right: 20rpx;
+}
+
+.label {
+  flex: 1;
+  font-size: 28rpx;
+  color: #ccc;
+}
+
+.arrow {
+  font-size: 32rpx;
+  color: #555;
+}
+
+.version {
+  text-align: center;
+  margin-top: 60rpx;
+  font-size: 22rpx;
+  color: #444;
+}

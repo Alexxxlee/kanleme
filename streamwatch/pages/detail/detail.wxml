@@ -1,0 +1,75 @@
+<!--detail.wxml-->
+<view class="detail-container">
+  <!-- 背景图 -->
+  <image class="backdrop" src="{{detail.backdrop_path}}" mode="aspectFill"></image>
+  <view class="backdrop-mask"></view>
+
+  <!-- 内容 -->
+  <view class="content">
+    <!-- 基本信息 -->
+    <view class="header">
+      <image class="poster" src="{{detail.poster_path}}" mode="aspectFill"></image>
+      <view class="info">
+        <view class="title">{{detail.title}}</view>
+        <view class="original-title">{{detail.original_title}}</view>
+        <view class="meta">
+          <text class="year">{{detail.release_date}}</text>
+          <text class="dot">·</text>
+          <text class="runtime">{{detail.runtime}} 分钟</text>
+          <text class="dot">·</text>
+          <text class="genre">{{detail.genres}}</text>
+        </view>
+        
+        <!-- 评分 -->
+        <view class="ratings">
+          <view class="rating-item">
+            <text class="score">{{detail.vote_average}}</text>
+            <text class="label">TMDB</text>
+          </view>
+          <view class="rating-item">
+            <text class="score">{{detail.imdb_rating}}</text>
+            <text class="label">IMDB</text>
+          </view>
+          <view class="rating-item">
+            <text class="score">{{detail.douban_rating}}</text>
+            <text class="label">豆瓣</text>
+          </view>
+        </view>
+
+        <!-- 平台 -->
+        <view class="platforms">
+          <text class="platform-tag platform-{{detail.platform}}">{{detail.platformText}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 简介 -->
+    <view class="section">
+      <view class="section-title">剧情简介</view>
+      <view class="overview">{{detail.overview}}</view>
+    </view>
+
+    <!-- 演职员 -->
+    <view class="section">
+      <view class="section-title">主演</view>
+      <scroll-view class="cast-scroll" scroll-x="true">
+        <view class="cast-list">
+          <view class="cast-item" wx:for="{{detail.cast}}" wx:key="index">
+            <image class="cast-img" src="{{item.profile_path}}" mode="aspectFill"></image>
+            <view class="cast-name">{{item.name}}</view>
+            <view class="cast-character">{{item.character}}</view>
+          </view>
+        </view>
+      </scroll-view>
+    </view>
+
+    <!-- 操作按钮 -->
+    <view class="actions">
+      <view class="btn btn-primary" bindtap="markFavorite">
+        <text wx:if="{{!isFavorite}}">★ 想看</text>
+        <text wx:else>✓ 已标记</text>
+      </view>
+      <view class="btn btn-secondary">分享</view>
+    </view>
+  </view>
+</view>

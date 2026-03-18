@@ -1,0 +1,202 @@
+/* index.wxss */
+page {
+  background-color: #0d0d0d;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* 页面容器 */
+.container {
+  padding: 0;
+  background-color: #0d0d0d;
+  min-height: 100vh;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* 标题区 */
+.header {
+  padding: 40rpx 30rpx 20rpx;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.logo-icon {
+  width: 52rpx;
+  height: 52rpx;
+  background: linear-gradient(135deg, #E50914, #B20710);
+  border-radius: 12rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  color: #fff;
+}
+
+.logo-text {
+  font-size: 48rpx;
+  font-weight: 800;
+  color: #FFE4B5;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: #888;
+  margin-top: 8rpx;
+  padding-left: 0;
+}
+
+/* 平台筛选 */
+.platform-scroll {
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #0d0d0d;
+  z-index: 100;
+  padding: 10rpx 20rpx;
+}
+
+.platform-list {
+  display: flex;
+  gap: 16rpx;
+}
+
+.platform-tag {
+  padding: 14rpx 28rpx;
+  background-color: #1a1a1a;
+  border-radius: 30rpx;
+  font-size: 24rpx;
+  color: #999;
+  white-space: nowrap;
+  border: 1rpx solid #2a2a2a;
+  transition: all 0.2s;
+}
+
+.platform-tag.active {
+  color: #fff;
+  border-color: #E50914;
+  background-color: #E50914;
+}
+
+.platform-tag.platform-netflix.active { background-color: #E50914; border-color: #E50914; }
+.platform-tag.platform-disney.active { background-color: #113CCF; border-color: #113CCF; }
+.platform-tag.platform-hbo.active { background-color: #5822B4; border-color: #5822B4; }
+.platform-tag.platform-apple.active { background-color: #555; border-color: #555; }
+.platform-tag.platform-amazon.active { background-color: #00A8E1; border-color: #00A8E1; }
+
+/* 分类 */
+.category-scroll {
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #0d0d0d;
+  z-index: 99;
+  padding: 16rpx 20rpx;
+}
+
+.category-list {
+  display: flex;
+  gap: 24rpx;
+}
+
+.category-item {
+  font-size: 26rpx;
+  color: #666;
+  white-space: nowrap;
+  padding-bottom: 8rpx;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6rpx;
+}
+
+.category-item.active {
+  color: #FFE4B5;
+  font-weight: 600;
+}
+
+.category-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24rpx;
+  height: 4rpx;
+  background-color: #FFE4B5;
+  border-radius: 2rpx;
+}
+
+/* 海报墙 */
+.poster-wall {
+  padding: 16rpx 20rpx;
+}
+
+.poster-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+.poster-card {
+  width: calc(50% - 8rpx);
+  aspect-ratio: 2/3;
+  border-radius: 16rpx;
+  overflow: hidden;
+  position: relative;
+  background-color: #1a1a1a;
+}
+
+.poster-img {
+  width: 100%;
+  height: 100%;
+}
+
+.poster-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 50rpx 14rpx 14rpx;
+  background: linear-gradient(transparent, rgba(0,0,0,0.95));
+}
+
+.poster-title {
+  font-size: 24rpx;
+  font-weight: 600;
+  margin-bottom: 6rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.poster-meta {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.platform-badge {
+  padding: 3rpx 10rpx;
+  border-radius: 6rpx;
+  font-size: 18rpx;
+  font-weight: 600;
+}
+
+.rating {
+  font-size: 20rpx;
+  color: #ffa500;
+}
+
+/* 加载更多 */
+.load-more {
+  text-align: center;
+  padding: 30rpx;
+  color: #555;
+  font-size: 24rpx;
+}
